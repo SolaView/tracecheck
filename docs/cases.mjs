@@ -12,7 +12,7 @@ export const stories = [
     zh: ["下班后的球局", "组织者留言", "群消息草稿"]
   },
   {
-    name: "Hyperplane", slug: "hyperplane",
+    name: "SolaOS", slug: "solaos",
     en: ["A team review", "The project log", "Agent update"],
     zh: ["一次团队复核", "项目记录", "智能体简报"]
   }

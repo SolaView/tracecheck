@@ -56,7 +56,7 @@ Each [fictional scenario](docs/cases.mjs) has an English and a Chinese version, 
 | --- | --- | --- |
 | Family memoir | A possible date vs. a certain one | [Heritage](https://www.solaview.ca/products/heritage/) |
 | Community sports | Being first in line vs. holding a spot | [SportHop](https://www.solaview.ca/products/sporthop/) |
-| Team review | Approval of one part vs. permission to publish | [Hyperplane](https://www.solaview.ca/products/hyperplane/) |
+| Team review | Approval of one part vs. permission to publish | [SolaOS](https://www.solaview.ca/products/solaos/) |
 
 The browser compares your choices with the reference labels. It highlights the evidence locally. No account, model calls or API keys are needed. This is an independent experiment by [SolaView](https://www.solaview.ca/). All stories are invented for the exercise.
 
