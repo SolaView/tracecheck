@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tracecheck · Grok in English and Chinese</title>
+  <meta name="description" content="Explore 18 paired judgments from one Grok evaluation. Compare decisions and exact source quotes in English and Chinese.">
+  <meta property="og:image" content="https://solaview.github.io/tracecheck/stories.jpg">
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="report.css">
+  <script type="module" src="report.mjs"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="https://www.solaview.ca/"><img src="../mark.svg" width="42" height="42" alt="">SolaView</a>
+    <a class="play" href="../">Tracecheck ↗</a>
+    <button id="language" lang="zh">中文</button>
+    <a href="https://github.com/SolaView/tracecheck">GitHub ↗</a>
+  </header>
+  <p id="loading" role="status">Loading the evaluation…</p>
+  <main hidden>
+    <section class="intro">
+      <div>
+        <div id="edition" class="eyebrow"></div>
+        <h1 id="title"></h1>
+        <p id="lede"></p>
+      </div>
+      <div class="art" aria-hidden="true"><div></div><div></div><div></div></div>
+    </section>
+    <section class="chart" aria-labelledby="compare">
+      <div class="chart-top">
+        <h2 id="compare"></h2>
+        <div id="metrics" role="group">
+          <button data-axis="pass"></button><button data-axis="label"></button><button data-axis="quote"></button>
+        </div>
+      </div>
+      <div id="chart-area">
+        <div class="language-row"><b>EN</b><b>中文</b></div>
+        <div id="tracks"></div>
+        <div class="totals"><b id="en-count"></b><b id="zh-count"></b></div>
+      </div>
+      <div class="guide">
+        <span id="legend"></span><span id="hint"></span>
+      </div>
+      <p id="comparison" aria-live="polite"></p>
+    </section>
+    <section class="inspect" aria-labelledby="case-title">
+      <div class="nav">
+        <div>
+          <div class="eyebrow" id="case-number"></div>
+          <h2 id="case-title"></h2>
+        </div>
+        <button id="previous">←</button>
+        <button id="next">→</button>
+      </div>
+      <div id="cards"></div>
+      <p id="reason"></p>
+      <p id="reading"></p>
+      <div class="footnotes"><strong id="analysis-title"></strong><div id="shortcuts"></div></div>
+    </section>
+    <section class="breakdown">
+      <div><div id="summary-name" class="eyebrow"></div>
+        <h2 id="summary-title"></h2><p id="explain"></p>
+      </div>
+      <div id="bars"></div>
+    </section>
+    <section class="method">
+      <h2 id="method-title"></h2>
+      <div id="method-copy"></div>
+      <a id="data" href="run.json" download></a>
+      <a id="code" href="https://github.com/SolaView/tracecheck/tree/main/docs/report"></a>
+    </section>
+    <footer><a href="../" id="game"></a><a href="https://github.com/SolaView">SolaView ↗</a></footer>
+  </main>
+  <noscript>JavaScript is needed for the charts. <a href="run.json">Read the run data.</a></noscript>
+</body>
+</html>

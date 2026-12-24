@@ -15,6 +15,39 @@ A mother remembers two possible summers. A player is first on the waitlist. A re
   </picture>
 </a>
 
+## Grok 4.7 in English and Chinese
+
+<a href="https://solaview.github.io/tracecheck/report/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/report/overview-still.svg">
+    <img alt="Grok 4.7 passed both checks on six English and seven Chinese cases out of nine per language." src="docs/report/overview.svg" width="100%">
+  </picture>
+</a>
+
+In a single run on 24 December 2026 UTC, Grok passed **13 of 18** cases. It chose the same label in eight of nine pairs. The one split was a court booking. Does “Court two is for doubles” mean a permanent rule or tonight’s plan?
+
+| Check | English | Chinese | Total |
+| --- | ---: | ---: | ---: |
+| Reference judgment | 7/9 | 8/9 | 15/18 |
+| Verbatim quote with the required span | 8/9 | 8/9 | 16/18 |
+| Both | 6/9 | 7/9 | 13/18 |
+
+Both quote misses were genuine excerpts. In both languages, Grok cited the cousin in the canoe while our reference marked the person taking the photo. One required passage can exclude useful evidence. These nine pairs describe this run and cannot establish a general language advantage.
+
+[**Explore the report →**](https://solaview.github.io/tracecheck/report/) · [中文报告](https://solaview.github.io/tracecheck/report/#zh) · [View the answers](https://github.com/SolaView/tracecheck/blob/main/docs/report/run.json)
+
+### Recheck the published scores
+
+The run used Grok CLI 1.0.116, model `grok-4.7`, one fresh single-turn session per case and the [original cases and scoring rules](https://github.com/SolaView/tracecheck/tree/4d198dbd08e0c89bb1bc5888bf4fcef613a1f801). The same English instructions and JSON schema applied in both languages. Cross-session memory, subagents and web search were disabled. [Run data](docs/report/run.json) includes the instructions, schema, labels and exact returned quotes. Each model input was the corresponding JSON object from `node cli.mjs --list`.
+
+To reproduce the **scoring** offline from the repository root, run these commands. No model calls are made.
+
+```sh
+node -e 'console.log(JSON.stringify(require("./docs/report/run.json").answers))' > answers.json
+node cli.mjs --score answers.json
+node --test
+```
+
 ## What you can test
 
 Each [fictional scenario](docs/cases.mjs) has an English and a Chinese version, a claim, a reference judgment and a short evidence span. Nine pairs give 18 cases. Every setting has one example of each label per language.
@@ -50,7 +83,7 @@ node cli.mjs --grok summer-en
 node cli.mjs --grok all
 ```
 
-The [adapter](evaluate.mjs) sends only the case ID, source and claim with fixed instructions and a [structured output schema](https://docs.x.ai/developers/model-capabilities/text/structured-outputs). The default model is `grok-4.7`. Set `XAI_MODEL` to select another compatible model. The run prints the model name, responses and per-case checks. The offline tests mock the service. No model scores are reported here.
+The [adapter](evaluate.mjs) sends only the case ID, source and claim with fixed instructions and a [structured output schema](https://docs.x.ai/developers/model-capabilities/text/structured-outputs). The default model is `grok-4.7`. Set `XAI_MODEL` to select another compatible model. The run prints the model name, responses and per-case checks. This optional API runner uses the Responses API. The published report used the Grok CLI. Its recorded answers are fixed, and fresh runs may vary.
 
 ## Score any model offline
 
@@ -78,4 +111,4 @@ Open an issue with an invented source, a single claim, your proposed label and t
 
 ## License
 
-The code, examples and documentation use the [MIT License](LICENSE). The SolaView name, product names, logo and artwork, including `docs/mark.svg`, `docs/stories.jpg` and the `docs/trace*.svg` illustrations, are excluded from that grant.
+The code, examples and documentation use the [MIT License](LICENSE). The SolaView name, product names, logo and artwork, including `docs/mark.svg`, `docs/stories.jpg` the `docs/trace*.svg` illustrations and the `docs/report/overview*.svg` graphics, are excluded from that grant.

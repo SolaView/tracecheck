@@ -9,7 +9,7 @@ const copy = {
     options: ["Supported", "Uncertain", "Contradicted"],
     yes: "You got it", no: "Take a closer look", next: "Next story →", end: "See results →",
     note: "Fictional examples · Reviewed on your device · No API calls",
-    learn: "How it works ↗", run: "Evaluate Grok ↗", again: "Play again",
+    learn: "Grok 4.7 report →", run: "Evaluate Grok ↗", again: "Play again",
     score: n => n + " of 9 matched the guide.",
     recap: "A date, a place on a team, an approval. Small edits can change what someone remembers or decides. Try the other language to see what survives translation."
   },
@@ -19,7 +19,7 @@ const copy = {
     options: ["有据可依", "无法确定", "与原文矛盾"],
     yes: "判断正确", no: "再看一眼原文", next: "下一个 →", end: "查看结果 →",
     note: "虚构示例 · 仅在你的设备上运行 · 不调用 API",
-    learn: "查看评测方法 ↗", run: "用 Grok 评测 ↗", again: "再试一次",
+    learn: "Grok 4.7 评测报告 →", run: "用 Grok 评测 ↗", again: "再试一次",
     score: n => "9 个故事中，你答对了 " + n + " 个。",
     recap: "一个年份、一个名额、一次审批。改动几个字，就可能改变一个人记住的事、做出的决定。换一种语言，看看哪些细节还在。"
   }
@@ -36,6 +36,7 @@ function show() {
   document.documentElement.lang = lang
   $("title").innerHTML = ui.title
   $("language").textContent = ui.language
+  $("learn").href = lang === "zh" ? "./report/#zh" : "./report/"
   $("language").lang = lang === "en" ? "zh" : "en"
   for (const id of ["note", "learn", "question", "again", "run"]) $(id).textContent = ui[id]
   $("count").textContent = ui.unit + " 0" + Math.min(index + 1, list.length) + " / 09"
