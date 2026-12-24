@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="258" viewBox="0 0 1200 258">
+<title>Tracecheck. Mom remembers 1986 or 1987. The draft picks 1986. The date is uncertain.</title>
+<style>
+text {font-family:"Helvetica Neue",Arial,sans-serif;fill:#fdf7e8}
+.label {font-size:19px;letter-spacing:3px;fill:#c4d8cb}
+.quote {font-family:"Times New Roman",serif;font-size:44px;letter-spacing:-1px}
+@keyframes voice{0%,35%,100%{transform:scaleY(.4)}15%,23%{transform:scaleY(1.1)}}
+@keyframes underline{0%,31%{transform:scaleX(0)}47%,88%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes appear{0%,51%,100%{opacity:.15;transform:translateY(6px)}63%,90%{opacity:1;transform:none}}
+@keyframes arrow{0%,15%,100%{opacity:.4;transform:translateX(-6px)}32%,90%{opacity:1;transform:none}}
+@keyframes clock{0%{transform:scaleX(0)}93%,100%{transform:scaleX(1)}}
+@media(prefers-reduced-motion:no-preference){
+.wave path{animation:voice 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.wave path:nth-child(odd){animation-delay:.4s}
+.wave path:nth-child(3n){animation-delay:.7s}
+.line{animation:underline 7s ease-in-out infinite;transform-box:fill-box}
+.arrow{animation:arrow 7s ease-out infinite}
+.stamp{animation:appear 7s ease-in-out infinite}
+.time{animation:clock 7s linear infinite}
+}
+</style>
+<rect width="1200" height="258" fill="#103a32" rx="20"/>
+<path d="M0 219H1200" stroke="#437064"/>
+<g transform="translate(42 48)">
+<text y="5" class="label">01　MOM’S WORDS</text>
+<g class="wave" fill="none" stroke="#ffc487" stroke-linecap="round" stroke-width="4">
+<path d="M238 -5v6"/><path d="M246 -9v14"/><path d="M254 -17v30"/><path d="M262 -11v18"/><path d="M270 -6v8"/><path d="M278 -14v24"/><path d="M286 -20v36"/><path d="M294 -9v14"/><path d="M302 -5v6"/>
+</g>
+<text class="quote" y="64">“It was 1986 or 1987,</text><text class="quote" y="113">I think.”</text>
+<path class="line" d="M221 76H359" stroke="#ffad63" stroke-width="4"/>
+</g>
+<path class="arrow" d="M438 105h45m-13-13 13 13-13 13" stroke="#ffbf84" stroke-width="2.8" fill="none"/>
+<g transform="translate(536 48)">
+<text y="5" class="label">02　THE DRAFT</text>
+<text class="quote" y="64">“I learned to play</text><text class="quote" y="113">in 1986.”</text>
+<path class="line" d="M42 125H132" stroke="#ffad63" stroke-width="4"/>
+</g>
+<g transform="translate(907 68)"><g class="stamp">
+<rect width="247" height="76" rx="38" fill="#ffca92"/>
+<text x="123.5" y="49" text-anchor="middle" style="font-size:31px;fill:#17352b;font-weight:600">Uncertain</text>
+</g></g>
+<rect class="time" y="218" height="3" width="1200" fill="#ffbb73"/>
+<text x="42" y="244" class="label" style="font-size:14px">TRACECHECK　 /　 HERITAGE</text>
+<text x="1156" y="244" text-anchor="end" class="label" style="font-size:14px">01　 /　 09</text>
+</svg>

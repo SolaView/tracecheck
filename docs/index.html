@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tracecheck · SolaView</title>
+  <meta name="description" content="Did the draft stay true? Compare a claim with the words behind it in nine short stories, in English or Chinese.">
+  <meta property="og:image" content="https://solaview.github.io/tracecheck/stories.jpg">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="https://www.solaview.ca/"><img src="mark.svg" alt="" width="41" height="41">SolaView</a>
+    <span class="slash">/</span><strong>Tracecheck</strong>
+    <button id="language" lang="zh">中文</button>
+    <a href="https://github.com/SolaView/tracecheck">GitHub ↗</a>
+  </header>
+  <main>
+    <div class="heading">
+      <h1 id="title">Did the draft <i>stay true?</i></h1>
+      <div class="progress"><span id="count"></span><div id="steps"></div></div>
+    </div>
+    <noscript>Enable JavaScript to try the cases, or read them on GitHub.</noscript>
+    <section id="scene" hidden>
+      <div id="poster" aria-hidden="true"><div class="art"></div><div class="light"></div>
+        <div class="caption"><span id="product"></span><div id="chapter"></div></div>
+      </div>
+      <div class="page">
+        <div class="text">
+          <div id="sourceType" class="kicker"></div>
+          <blockquote id="source"></blockquote>
+          <div class="divider"><span>↓</span></div>
+          <div id="claimType" class="kicker"></div>
+          <p id="claim"></p>
+        </div>
+        <div id="choice">
+          <p id="question"></p><div id="buttons"></div>
+        </div>
+        <div id="feedback" hidden>
+          <div role="status"><strong id="verdict"></strong><p id="reason"></p></div>
+          <button id="next"></button>
+        </div>
+      </div>
+    </section>
+    <section id="finish" hidden><div class="strip"></div><h2 id="score"></h2><p id="recap"></p>
+      <button id="again"></button> <a id="run" href="https://github.com/SolaView/tracecheck#run-with-grok"></a>
+    </section>
+    <footer><span id="note"></span><a id="learn" href="https://github.com/SolaView/tracecheck"></a></footer>
+  </main>
+</body>
+</html>

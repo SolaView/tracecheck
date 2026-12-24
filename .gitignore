@@ -1,0 +1,6 @@
+.env
+.env.*
+*.log
+answers.json
+results.json
+.DS_Store
